@@ -1,0 +1,26 @@
+# 관심 단지 목록
+# complexNo는 fin.land.naver.com에서 단지 페이지 접속 후 URL에서 확인
+# 예: https://fin.land.naver.com/complexes/110746 → complexNo: "110746"
+complexes:
+  - name: "광교아이파크"
+    complexNo: "110746"
+    exclusiveAreaMin: 84   # 전용면적 최소 (㎡)
+    exclusiveAreaMax: 85   # 전용면적 최대 (㎡)
+  - name: "광교호반베르디움"
+    complexNo: ""  # fin.land.naver.com에서 검색 후 URL에서 확인
+    exclusiveAreaMin: 0
+    exclusiveAreaMax: 999
+
+# 거래 유형: A1=매매, B1=전세, B2=월세
+trade_type: "A1"
+
+# 체크 주기 (초)
+check_interval: 3600
+
+# 텔레그램 설정
+telegram:
+  bot_token: ""  # 로컬 실행 시 입력, GitHub Actions에서는 Secrets 사용
+  chat_id: ""
+
+# DB 파일 경로
+db_path: "data/prices.db"
